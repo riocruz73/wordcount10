@@ -11,3 +11,5 @@ for f in root.rglob('*'):
 for h, paths in seen.items():
     if len(paths) > 1:
         print(h, *paths)
+def ping() -> None:
+    print('ping')
